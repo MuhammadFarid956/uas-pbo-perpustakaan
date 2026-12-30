@@ -7,7 +7,7 @@ export interface AuthenticatedUser {
 
 /**
  * Mengambil data petugas yang sedang login dari payload token JWT.
- * Contoh pemakaian di Controller (Anggota 3):
+ * Contoh pemakaian di Controller (Anggota 1):
  *   create(@Body() dto: CreatePeminjamanDto, @CurrentUser() user: AuthenticatedUser)
  */
 export const CurrentUser = createParamDecorator(
