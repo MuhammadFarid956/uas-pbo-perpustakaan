@@ -5,10 +5,10 @@ Backend REST API dibangun menggunakan **NestJS**, **TypeORM**, **MySQL**, **Swag
 ## Anggota Kelompok & Pembagian Modul (Anti Merge Conflict)
 
 | Anggota | NIM | Branch Git | Folder Tanggung Jawab |
-| :--- | :--- | :--- | :--- |
-| Ahmad Kholil Y | 250101001 | `fitur/auth-prodi-mahasiswa` | `src/common/`, `src/auth/`, `src/users/`, `src/program-studi/`, `src/mahasiswa/` |
+| :--- | :--- | :--- | :--- ||
+| Ahmad Kholil Y | 250101001 | `fitur/peminjaman-transaksi` | `src/peminjaman/`, `src/detail-peminjaman/` 
 | Alfian Cahyo N | 250101004 | `fitur/kategori-buku` | `src/kategori/`, `src/buku/` |
-| Muhammad Farid I M | 250101019 | `fitur/peminjaman-transaksi` | `src/peminjaman/`, `src/detail-peminjaman/` |
+| Muhammad Farid I M | 250101019 | `fitur/auth-prodi-mahasiswa` | `src/common/`, `src/auth/`, `src/users/`, `src/program-studi/`, `src/mahasiswa/` |
 
 > *Pembagian di atas adalah rekomendasi awal; anggota dapat bertukar peran sesuai kesepakatan tim. Aturan utama: setiap anggota hanya mengedit folder miliknya dan tidak mengubah `src/app.module.ts` atau `*.entity.ts` tanpa koordinasi di grup.*
 
